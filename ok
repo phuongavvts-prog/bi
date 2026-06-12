@@ -1,0 +1,7 @@
+git clone https://github.com/BI/BI.git
+git status
+git add TÊP_CẦN_THÊM
+git commit -m "Mô tả thay đổi"
+git push origin main
+git checkout -b TÊN_NHÁNH
+git checkout TÊN_NHÁNH
